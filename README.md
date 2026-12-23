@@ -7,13 +7,21 @@ VST3 pour Windows, pensé pour enregistrer au micro comme pour mixer.</p>
 
 ![One Take, correction de hauteur](docs/interface-autotune.png)
 
+## Installer
+
+1. Télécharge **[l'installateur Windows](https://github.com/Nalouye/one-take-releases/raw/main/OneTake-0.3.0-Installateur.exe)** (Windows 64 bits).
+2. Ferme ton logiciel de musique, puis lance l'installateur. Il n'est pas signé : si Windows affiche « Windows a protégé votre ordinateur », clique sur **Informations complémentaires**, puis sur **Exécuter quand même**.
+3. Dans FL Studio : **Options > Manage plugins > Find installed plugins**, puis ajoute One Take sur la piste de ta voix.
+
+Pour le retirer, passe par les applications installées de Windows.
+
 ## En bref
 
 - **Mode Auto** : One Take écoute ta voix et règle la chaîne pour toi.
-- **Préréglages** pour le chant, le rap et les effets.
+- **Préréglages** pour le chant, le rap et les effets, et 19 ambiances inspirées d'artistes.
 - **Voix de référence** : rapproche l'égalisation et la compression d'une voix que tu lui donnes.
 - **Latence faible** pour chanter au casque, **qualité maximale** pour le mixage.
-- **Quatre thèmes** : Sombre, Clair, Bleu nuit, Prune.
+- **Quatre thèmes** : Sombre, Clair, Bleu nuit, Prune, avec des effets de lumière que tu peux couper.
 
 ## La chaîne
 
@@ -33,6 +41,10 @@ VST3 pour Windows, pensé pour enregistrer au micro comme pour mixer.</p>
 
 ![One Take, égaliseur](docs/interface-egaliseur.png)
 
+![One Take, préréglages](docs/interface-artistes.png)
+
+*Les préréglages « Esprit… » sont inspirés d'un univers musical. Ils ne sont ni réalisés ni approuvés par les artistes cités.*
+
 ## Aussi dans One Take
 
 - **Throw** : un bouton automatisable pour envoyer un mot dans l'écho.
@@ -42,8 +54,12 @@ VST3 pour Windows, pensé pour enregistrer au micro comme pour mixer.</p>
 
 ## Mises à jour
 
-One Take vérifie s'il existe une nouvelle version. Rien ne s'installe sans ton accord : ouvre l'engrenage, clique sur **Mettre à jour**, accepte la demande de Windows puis ferme ton logiciel de musique. La version précédente est conservée à côté.
+One Take vérifie de temps en temps s'il existe une nouvelle version et l'annonce en haut à droite. Rien ne s'installe sans ton accord : ouvre l'engrenage, clique sur **Mettre à jour**, puis redémarre ton logiciel de musique. La version précédente est conservée à côté.
+
+Selon l'option choisie dans l'installateur, Windows peut demander une autorisation à chaque mise à jour.
 
 ## À propos
 
 One Take est en cours de développement. Ce dépôt sert à distribuer les mises à jour et ne contient pas le code source.
+
+Le logo utilise la police [Comfortaa](docs/Comfortaa-LICENSE.txt), sous licence OFL.

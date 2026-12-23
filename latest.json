@@ -1,6 +1,6 @@
 {
-    "version":  "0.2.1",
-    "url":  "https://raw.githubusercontent.com/Nalouye/one-take-releases/main/OneTake-0.2.1.bin",
-    "sha256":  "2243287b49d7fd53c6ca5e0ed502e7e81732f355b2dfc376dc5195de3a416d0f",
-    "notes":  "Animation d\u0027ouverture avec le nouveau logo."
+    "version": "0.3.0",
+    "url": "https://raw.githubusercontent.com/Nalouye/one-take-releases/main/OneTake-0.3.0.bin",
+    "sha256": "db90d288fe48dafcabae13008eac1abaf6311d53ab50b85a7534369ab2af9b32",
+    "notes": "19 préréglages Artistes, nouveau logo, effets de lumière et annonce des mises à jour."
 }
