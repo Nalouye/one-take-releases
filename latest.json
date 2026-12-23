@@ -1,6 +1,6 @@
 {
-    "version": "0.3.0",
-    "url": "https://raw.githubusercontent.com/Nalouye/one-take-releases/main/OneTake-0.3.0.bin",
-    "sha256": "db90d288fe48dafcabae13008eac1abaf6311d53ab50b85a7534369ab2af9b32",
-    "notes": "19 préréglages Artistes, nouveau logo, effets de lumière et annonce des mises à jour."
+    "version": "0.4.0",
+    "url": "https://raw.githubusercontent.com/Nalouye/one-take-releases/main/OneTake-0.4.0.bin",
+    "sha256": "bf7bb1dc0072b3e15e818efe9c88f877dd1f679bc3d10481ac8a2014b256cbb2",
+    "notes": "14 effets à cumuler, Reverse, Stutter et Tape stop, textes corrigés."
 }

@@ -9,7 +9,7 @@ VST3 pour Windows, pensé pour enregistrer au micro comme pour mixer.</p>
 
 ## Installer
 
-1. Télécharge **[l'installateur Windows](https://github.com/Nalouye/one-take-releases/raw/main/OneTake-0.3.0-Installateur.exe)** (Windows 64 bits).
+1. Télécharge **[l'installateur Windows](https://github.com/Nalouye/one-take-releases/raw/main/OneTake-0.3.0-Installateur.exe)** (Windows 64 bits). Il installe la version 0.3.0 ; One Take te propose ensuite la dernière mise à jour.
 2. Ferme ton logiciel de musique, puis lance l'installateur. Il n'est pas signé : si Windows affiche « Windows a protégé votre ordinateur », clique sur **Informations complémentaires**, puis sur **Exécuter quand même**.
 3. Dans FL Studio : **Options > Manage plugins > Find installed plugins**, puis ajoute One Take sur la piste de ta voix.
 
@@ -35,11 +35,13 @@ Pour le retirer, passe par les applications installées de Windows.
 | De-esser | Adoucit les sifflantes |
 | Saturation | Cinq couleurs, de la lampe à la bande |
 | Air | Ouvre le haut du spectre |
-| Effets | Téléphone, radio, mégaphone, lo-fi, doubleur, chorus, délai |
+| Effets | 14 effets à cumuler, chacun avec son dosage : téléphone, radio, mégaphone, lo-fi, doubleur, chorus, délai, phaser, flanger, vocodeur, sous l'eau, auto-pan, shimmer, vinyle / K7 |
 | Réverb | Calable sur le tempo |
 | Limiteur | Empêche la sortie de saturer |
 
 ![One Take, égaliseur](docs/interface-egaliseur.png)
+
+![One Take, module Effets](docs/interface-effets.png)
 
 ![One Take, préréglages](docs/interface-artistes.png)
 
@@ -47,7 +49,7 @@ Pour le retirer, passe par les applications installées de Windows.
 
 ## Aussi dans One Take
 
-- **Throw** : un bouton automatisable pour envoyer un mot dans l'écho.
+- **Quatre boutons à tenir**, automatisables : **Throw** envoie un mot dans l'écho, **Reverse** relit la voix à l'envers, **Stutter** la répète en rafale, **Tape stop** l'arrête comme une bande.
 - **Détection de la clé** à partir d'une instru.
 - **Mesure du volume (LUFS)** en sortie.
 - En option : **ordre libre des modules** et **volume automatique** de la voix.
