@@ -5,6 +5,8 @@
 <p align="center"><b>Toute la chaîne voix dans un seul plugin.</b><br>
 Pour Windows (VST3) et Mac (VST3, Audio Unit), pensé pour enregistrer au micro comme pour mixer.</p>
 
+<p align="center"><b><a href="https://nalouye.github.io/one-take-releases/">Voir le site de One Take</a></b></p>
+
 <!-- version -->
 ## Dernière version : 0.4.0
 
