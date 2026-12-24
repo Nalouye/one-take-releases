@@ -3,12 +3,14 @@
 </p>
 
 <p align="center"><b>Toute la chaîne voix dans un seul plugin.</b><br>
-VST3 pour Windows, pensé pour enregistrer au micro comme pour mixer.</p>
+Pour Windows (VST3) et Mac (VST3, Audio Unit), pensé pour enregistrer au micro comme pour mixer.</p>
 
 <!-- version -->
 ## Dernière version : 0.4.0
 
 **[Télécharger One Take 0.4.0 pour Windows](https://github.com/Nalouye/one-take-releases/raw/main/OneTake-0.4.0-Installateur.exe)** (installateur, 64 bits)
+
+**[Télécharger One Take 0.4.0 pour Mac](https://github.com/Nalouye/one-take-releases/raw/main/OneTake-Mac-0.4.0.pkg)** (Intel et Apple Silicon)
 
 14 effets à cumuler, Reverse, Stutter et Tape stop, textes corrigés.
 <!-- /version -->
@@ -19,11 +21,19 @@ VST3 pour Windows, pensé pour enregistrer au micro comme pour mixer.</p>
 
 ## Installer
 
+### Windows
+
 1. Télécharge l'installateur de la dernière version, en haut de cette page.
 2. Ferme ton logiciel de musique, puis lance l'installateur. Il n'est pas signé : si Windows affiche « Windows a protégé votre ordinateur », clique sur **Informations complémentaires**, puis sur **Exécuter quand même**.
 3. Dans FL Studio : **Options > Manage plugins > Find installed plugins**, puis ajoute One Take sur la piste de ta voix.
 
 Pour le retirer, passe par les applications installées de Windows.
+
+### Mac (première version, Intel et Apple Silicon, macOS 10.13 ou plus)
+
+1. Télécharge le fichier `.pkg` pour Mac, en haut de cette page.
+2. Ferme ton logiciel de musique et ouvre le fichier. Il n'est pas signé par Apple : si macOS le bloque, va dans **Réglages Système > Confidentialité et sécurité**, puis clique sur **Ouvrir quand même**.
+3. Relance ton logiciel de musique et cherche les nouveaux plugins.
 
 ## En bref
 
