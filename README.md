@@ -13,6 +13,8 @@ VST3 pour Windows, pensé pour enregistrer au micro comme pour mixer.</p>
 14 effets à cumuler, Reverse, Stutter et Tape stop, textes corrigés.
 <!-- /version -->
 
+**[Voir la présentation vidéo (1 min 14, sans son)](docs/presentation.mp4)**
+
 ![One Take, correction de hauteur](docs/interface-autotune.png)
 
 ## Installer
