@@ -5,11 +5,19 @@
 <p align="center"><b>Toute la chaîne voix dans un seul plugin.</b><br>
 VST3 pour Windows, pensé pour enregistrer au micro comme pour mixer.</p>
 
+<!-- version -->
+## Dernière version : 0.4.0
+
+**[Télécharger One Take 0.4.0 pour Windows](https://github.com/Nalouye/one-take-releases/raw/main/OneTake-0.4.0-Installateur.exe)** (installateur, 64 bits)
+
+14 effets à cumuler, Reverse, Stutter et Tape stop, textes corrigés.
+<!-- /version -->
+
 ![One Take, correction de hauteur](docs/interface-autotune.png)
 
 ## Installer
 
-1. Télécharge **[l'installateur Windows](https://github.com/Nalouye/one-take-releases/raw/main/OneTake-0.3.0-Installateur.exe)** (Windows 64 bits). Il installe la version 0.3.0 ; One Take te propose ensuite la dernière mise à jour.
+1. Télécharge l'installateur de la dernière version, en haut de cette page.
 2. Ferme ton logiciel de musique, puis lance l'installateur. Il n'est pas signé : si Windows affiche « Windows a protégé votre ordinateur », clique sur **Informations complémentaires**, puis sur **Exécuter quand même**.
 3. Dans FL Studio : **Options > Manage plugins > Find installed plugins**, puis ajoute One Take sur la piste de ta voix.
 
@@ -59,6 +67,10 @@ Pour le retirer, passe par les applications installées de Windows.
 One Take vérifie de temps en temps s'il existe une nouvelle version et l'annonce en haut à droite. Rien ne s'installe sans ton accord : ouvre l'engrenage, clique sur **Mettre à jour**, puis redémarre ton logiciel de musique. La version précédente est conservée à côté.
 
 Selon l'option choisie dans l'installateur, Windows peut demander une autorisation à chaque mise à jour.
+
+## Versions précédentes
+
+Elles restent disponibles dans [versions-precedentes](versions-precedentes), si tu as besoin de revenir en arrière.
 
 ## À propos
 
